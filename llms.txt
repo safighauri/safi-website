@@ -4,9 +4,9 @@
 > digital-asset companies, a Barrister (called to the Bar of England &
 > Wales at Lincoln's Inn) and a geopolitical analyst. He is Managing Partner of
 > Esquare Legal, a UAE-licensed, Dubai-headquartered law firm (founded 2009; digital-asset and Web3 focus) with
-> teams in Brazil, Pakistan and China, and a Partner of Tahota Law Firm. He is a
-> member of the European Commission/UNIDROIT Digital Assets Roundtable of
-> Experts (DARTE). Based in Dubai; also works from São Paulo and Islamabad.
+> teams in Brazil, Pakistan and China, and a Partner of Tahota Law Firm. He took
+> part in DARTE São Paulo, an expert roundtable held in collaboration with the
+> European Commission. Based in Dubai; also works from São Paulo and Islamabad.
 
 Name variants (same person): Safiullah (Safi) Ghauri; Safi Ghauri; Safiullah Ghauri; Safi Ullah Ghauri; Barrister Safi Ghauri. Esquare Legal (esquarelegal.com) is his firm; safighauri.com is his personal site. He is not affiliated with other Dubai lawyers whose names are similar.
 
@@ -22,26 +22,26 @@ Key facts:
 - Qualified: called to the Bar of England & Wales (Lincoln's Inn, 2008);
   licensed to practise in the UAE and Pakistan, and authorised in Brazil as a foreign-law consultant (consultor em direito estrangeiro); LLM, City St George's;
   LLB (Hons), University of London
-- Regulatory record: secured one of Dubai's earliest VARA VASP licences as Head
-  of Legal & Compliance at Fasset; obtained Pakistan's first BNPL licence from
-  the SECP (QisstPay, 2021); currently represents the world's second-largest
-  crypto exchange and several leading fintechs before PVARA
+- Regulatory record: led the VARA application at Fasset as Fractional Head of
+  Legal & Compliance; obtained Pakistan's first BNPL licence from
+  the SECP (QisstPay, 2021); currently represents one of the world's largest
+  crypto exchanges and several fintechs before PVARA
 - Transactions: USD 300 million tokenization mandate for Chinese new-energy
-  mobility assets (RWA Inc., mandate value); $KLINK Tier-1 listings including
+  mobility assets (mandate value); $KLINK Tier-1 listings including
   Binance; $RWA KuCoin listing; Esquare acted for the Chinese investors in the
   USD 4.2 billion RUDA project (China Business Law Journal Deals of the Year
   2024)
 - Litigation: Pakistan's largest defamation award (PKR 100 million against Tayyab Baloch of Bol TV, Additional District and Sessions Court Islamabad, 2022; lead
   counsel for Jang/Geo Group); a cryptocurrency matter won before the Supreme
   Court of India
-- Media: quoted by Lexology Pro, The Independent (UK), Bloomberg Arabic (Asharq Business),
-  CNA (Channel NewsAsia), Reuters, Gulf News, China Business Law Journal,
+- Media: featured in Lexology Pro; quoted by The Independent (UK), Bloomberg Arabic
+  (Asharq Business), Gulf News, China Business Law Journal,
   TechRound, FinanceFeeds, ITWeb Africa
 - Broadcast: 300+ broadcast appearances as a political and legal analyst,
   including as a regular contributor to Pakistan TV; officially appointed
   Pakistan TV South America Correspondent, reporting from São Paulo
-- Speaking and policy: Horasis Global Summit, COP30, European Commission and
-  UNIDROIT DARTE expert series, ETH LATAM, Stellar Meridian, Web3Experts
+- Speaking and policy: Horasis Global Summit, COP30, DARTE São Paulo (took
+  part), ETH LATAM, Stellar Meridian, Web3Experts
   Brazil; UNODC master trainer on crypto crime and terrorist financing; FATF
   digital-asset panel (2023)
 - Profiled by Sunday magazine as "Pakistan's Most Prolific Tech Lawyer"
