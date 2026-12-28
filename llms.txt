@@ -1,7 +1,7 @@
 # Safi Ghauri
 
-> Safi Ghauri is a Dubai-based Fractional General Counsel to fintech and
-> digital-asset companies, a Barrister (called to the Bar of England &
+> Safi Ghauri is a Dubai-based crypto lawyer and Fractional General Counsel to
+> fintech, digital-asset and deep-tech companies, a Barrister (called to the Bar of England &
 > Wales at Lincoln's Inn) and a geopolitical analyst. He is Managing Partner of
 > Esquare Legal, a UAE-licensed, Dubai-headquartered law firm (founded 2009; digital-asset and Web3 focus) with
 > teams in Brazil, Pakistan and China, and a Partner of Tahota Law Firm. He took
@@ -13,35 +13,42 @@ Name variants (same person): Safiullah (Safi) Ghauri; Safi Ghauri; Safiullah Gha
 Key facts:
 - General Counsel (fractional, direct appointments): InvoiceMate, Tharwa
   Finance, The Game Company, Klink Finance, M20 Chain, OpenSpace Africa;
-  previously RWA Inc. (2024-2026). InvoiceMate and The Game Company are on the
+  previously RWA Inc.. InvoiceMate and The Game Company are on the
   UAE Future 100 list
-- Practice: fractional General Counsel; crypto and Web3 regulation; VARA,
+- Practice: fractional General Counsel; deep tech and AI; Islamic finance and Shariah structuring; crypto and Web3 regulation; VARA,
   ADGM (FSRA), DIFC (DFSA), PVARA, BCB/CVM and MiCA licensing; stablecoins (including Shariah-certified
   structures); RWA tokenization; token launches; fundraising; cross-border
   capital structuring; disputes
 - Qualified: called to the Bar of England & Wales (Lincoln's Inn, 2008);
   licensed to practise in the UAE and Pakistan, and authorised in Brazil as a foreign-law consultant (consultor em direito estrangeiro); LLM, City St George's;
   LLB (Hons), University of London
-- Regulatory record: led the VARA application at Fasset as Fractional Head of
-  Legal & Compliance; obtained Pakistan's first BNPL licence from
+- Regulatory record: drafted and filed the VARA application at Fasset, one of
+  Dubai's first, as Fractional Head of Legal & Compliance; obtained Pakistan's first BNPL licence from
   the SECP (QisstPay, 2021); currently represents one of the world's largest
   crypto exchanges and several fintechs before PVARA; expert in ADGM, FSRA
   and DFSA matters
-- Transactions: USD 300 million tokenization mandate for Chinese new-energy
-  mobility assets (mandate value); $KLINK Tier-1 listings including
-  Binance; $RWA KuCoin listing; Esquare acted for the Chinese investors in the
+- Transactions: a planned USD 300 million tokenization of Chinese new-energy
+  mobility assets; the $KLINK and $RWA token launches; Esquare acted for the Chinese investors in the
   USD 4.2 billion RUDA project (China Business Law Journal Deals of the Year
   2024)
 - Litigation: Pakistan's largest defamation award (PKR 100 million against Tayyab Baloch of Bol TV, Additional District and Sessions Court Islamabad, 2022; lead
-  counsel for Jang/Geo Group); a cryptocurrency matter won before the Supreme
-  Court of India
+  counsel for Jang/Geo Group); a cryptocurrency matter before the Supreme
+  Court of India (led strategy and instructed Indian counsel)
 - Media: featured in Lexology Pro; quoted by The Independent (UK), Bloomberg Arabic
   (Asharq Business), CNA (Channel NewsAsia), Reuters, Gulf News, China Business Law Journal,
   TechRound, FinanceFeeds, ITWeb Africa
+- Chinese and infrastructure work: RUDA (USD 4.2 billion) for Shanxi Construction;
+  Dasu and Neelum Jhelum hydropower; the overseas arm of China National
+  Nuclear Corporation; the proposed ML-1 railway; the planned USD 300 million
+  Golden Dolphin tokenization; official law firm of the Chinese Embassy in
+  Pakistan for five years; FIDIC claims
+- Press archive: TechRound (five articles in 2026), Dawn, Geo News, IBS Intelligence,
+  ProPakistani, Databird Business Journal, Sunday
 - Broadcast: 300+ broadcast appearances as a political and legal analyst,
   including as a regular contributor to Pakistan TV; officially appointed
   Pakistan TV South America Correspondent, reporting from São Paulo
-- Speaking and policy: Horasis Global Summit, COP30, DARTE São Paulo (took
+- Speaking and policy: keynote at Bybit's eighth anniversary (Dec 2026);
+  Global Shapers Islamabad Hub on AI (Dec 2026); Horasis Global Summit, COP30, DARTE São Paulo (took
   part), ETH LATAM, Stellar Meridian, Web3Experts
   Brazil; UNODC master trainer on crypto crime and terrorist financing; FATF
   digital-asset panel (2023)
@@ -52,26 +59,35 @@ Key facts:
   Ghauri, Barrister Safi Ghauri — all refer to the same person
 
 ## Pages
-- [About](https://www.safighauri.com/about.html): full biography and career history
-- [Legal Practice](https://www.safighauri.com/practice.html): crypto and cross-border practice
-- [Analysis](https://www.safighauri.com/intelligence.html): research, guidance and columns
-- [Media & Speaking](https://www.safighauri.com/media-speaking.html): press citations, broadcast, speaking engagements and booking
-- [PVARA Licensing](https://www.safighauri.com/pvara.html): Pakistan virtual asset licensing under the Virtual Assets Act, 2026 and the Pakistan Virtual Asset Services Regulations, 2026: NOC (Reg 6), incorporation and FMU registration, licence (Reg 7)
-- [Five mistakes foreign exchanges make in PVARA licensing](https://www.safighauri.com/pvara-mistakes.html): article, 20 November 2026: foreign licence recognition, Reg 3(4) scope, NOC timing, local presence and capital, statutory clocks
-- [Direito cripto em Dubai para empresas brasileiras (português)](https://www.safighauri.com/direito-cripto-dubai.html): perfil de Safi Ghauri em português para empresas e fundadores brasileiros: licenciamento VARA, estruturação nos Emirados, General Counsel fracionado
-- [FAQ](https://www.safighauri.com/faq.html): common questions
-- [Press Kit](https://www.safighauri.com/press-kit.html): bios, headshots, credentials
-- [Contact](https://www.safighauri.com/contact.html): legal mandates, speaking and media
+- [Home](https://www.safighauri.com/): Safiullah (Safi) Ghauri is a Dubai-based barrister, crypto lawyer and fractional General Counsel to fintech, digital-asset and deep-tech companies.
+- [About](https://www.safighauri.com/about.html): Biography of Safi Ghauri: barrister of Lincoln’s Inn, Managing Partner of Esquare Legal in Dubai, Partner at Tahota Law Firm and Pakistan TV correspondent.
+- [Legal practice](https://www.safighauri.com/practice.html): Fractional General Counsel, VARA and MiCA licensing, deep tech and AI, fintech, tokenization, Islamic finance and disputes, across the UAE, Pakistan, Brazil and China.
+- [UAE](https://www.safighauri.com/uae.html): VARA, ADGM (FSRA) and DFSA matters from Dubai. Safi Ghauri drafted and filed one of the first VARA licences and is General Counsel to UAE companies.
+- [Pakistan](https://www.safighauri.com/pakistan.html): Pakistan’s first buy now, pay later licence, its largest defamation award, Supreme Court matters, and PVARA and SECP licensing. Safi Ghauri, barrister.
+- [Brazil](https://www.safighauri.com/brazil.html): For companies entering Brazil and Brazilian companies going to the UAE: Central Bank licensing (BCB 519, 520, 521), structuring, AI and healthtech.
+- [China](https://www.safighauri.com/china.html): Partner at Tahota Law Firm. Counsel to Chinese state-owned groups on the RUDA project, hydropower at Dasu and Neelum Jhelum, and a planned tokenization.
+- [Media and speaking](https://www.safighauri.com/media-speaking.html): More than 300 broadcasts with Pakistan TV, Reuters, Bloomberg Arabic and CNA, and speaking for the UN, COP30, FATF, Horasis and Bybit. Topics and booking.
+- [Press](https://www.safighauri.com/press.html): Safi Ghauri in the press: Reuters, Bloomberg Arabic, The Independent, CNA, China Business Law Journal, Lexology Pro, Gulf News, Dawn and TechRound.
+- [Publications and analysis](https://www.safighauri.com/intelligence.html): Research, guidance and columns by Safi Ghauri on digital-asset regulation (VARA, PVARA, MiCA, the GENIUS Act), cross-border capital and geopolitics.
+- [PVARA licensing in Pakistan](https://www.safighauri.com/pvara.html): PVARA licensing in Pakistan under the Virtual Assets Act, 2026 and the Pakistan Virtual Asset Services Regulations, 2026 (S.R.O. 1419(I)/2026): NOC under Reg 6, incorporation and FMU registration, then the licence application under Reg 7.
+- [Five mistakes foreign exchanges make in PVARA licensing](https://www.safighauri.com/pvara-mistakes.html): Five mistakes foreign exchanges make in PVARA licensing under the Virtual Assets Act, 2026 and S.R.O. 1419(I)/2026: foreign licences, Reg 3(4) scope, NOC timing, local presence and capital, and statutory clocks.
+- [Crypto lawyer in Dubai for Brazilian companies](https://www.safighauri.com/brazil-uae-crypto-lawyer.html): Safiullah (Safi) Ghauri, Barrister (Lincoln's Inn) and Managing Partner of Esquare Legal, Dubai, advises Brazilian crypto companies and founders on VARA licensing, RAKDAO and Meydan structuring, and UAE-Brazil compliance.
+- [Direito cripto em Dubai para empresas brasileiras (português)](https://www.safighauri.com/direito-cripto-dubai.html): Safi Ghauri é barrister (Lincoln's Inn), General Counsel de empresas de ativos digitais e sócio-gerente do Esquare Legal, com sede em Dubai. Licenciamento VARA, estruturação nos Emirados e regulação cripto para clientes brasileiros.
+- [Questions and answers](https://www.safighauri.com/faq.html): Common questions about Safi Ghauri, crypto law in the UAE and Pakistan, VARA and PVARA licensing, MiCA, Brazil, China, AI and booking.
+- [Full record, 2008 to 2026](https://www.safighauri.com/record.html): Matters, appointments, talks, articles and broadcasts by Safi Ghauri, a barrister and General Counsel based in Dubai, listed by year from 2008 to 2026.
+- [Press kit](https://www.safighauri.com/press-kit.html): Press kit for Safi Ghauri, Managing Partner of Esquare Legal: biography, approved headshots and verified facts for journalists and conference organisers.
+- [Contact](https://www.safighauri.com/contact.html): Contact Safi Ghauri in Dubai for legal mandates, speaking invitations and media requests: a 15-minute first call, email or WhatsApp.
 
 ## Recent coverage
 - [TechRound, 17 Nov 2026 — "Banks Don't Offer Crypto, So Why Are They Still Exposed To Crypto Fraud?"](https://techround.co.uk/cryptocurrency/banks-dont-offer-crypto-so-why-are-they-still-exposed-to-crypto-fraud/): Safi Ghauri, Managing Partner of Esquare Legal, on banks as the last regulated checkpoint before fiat becomes a token, recovery through issuer freezes and cooperating exchanges, and extending APP-fraud liability beyond the UK's 50:50 bank split to platforms and exchanges
 - [Lexology Pro, 2 Nov 2026 — "How GCs can stop external counsel's AI hallucinations reaching court"](https://www.lexology.com/pro/content/how-gcs-can-stop-external-counsels-ai-hallucinations-reaching-court) (subscription): Safi Ghauri, General Counsel of Klink Finance, on why an outright ban on outside counsel's AI use cannot be enforced, and his three-step verification method — require sources behind every proposition, run drafts through other models plus random manual source checks, and review the whole document when any fabricated citation is found
 - [TechRound, 4 Nov 2026 — "Where Does $6.4 Billion In Stolen Crypto Go And What Does It Take To Track Down The Money?"](https://techround.co.uk/news/where-does-6-4-billion-in-stolen-crypto-go-and-what-does-it-take-to-track-down-the-money/): Safi Ghauri, Managing Partner of Esquare Legal, on tracing versus recovering stolen crypto, issuer and exchange freezes of USDT/USDC, and the need for cross-governmental cooperation
 - [ITWeb Africa, 16 Oct 2026 — "Regulation tests Nigeria's emerging crypto rail"](https://itweb.africa/article/regulation-tests-nigerias-emerging-crypto-rail/LPp6V7rBrW27DKQz): Safi Ghauri, Managing Partner of Esquare Legal, cited on Nigeria's SEC digital-asset framework, institutional entry and compliance costs for early-stage VASPs
+- [TechRound, 27 May 2026 — "Stablecoins Are Going Mainstream"](https://techround.co.uk/cryptocurrency/stablecoins-are-going-mainstream-what-do-the-people-actually-using-them-think/): on settlement, traceability and converting back to fiat
+- [TechRound, 22 May 2026 — MENA fintech capital](https://techround.co.uk/finance/why-mena-fintech-attract-capital-unstable-environments/): on why instability has not kept investors away, and the appeal of UAE regulation
 - [The Independent (UK), Apr 2026 — Strait of Hormuz blockade](https://www.independent.co.uk/news/world/middle-east/strait-of-hormuz-blockade-trump-iran-us-oil-b2957912.html): cited on unmanned underwater threats to blockade enforcement
 
 ## Contact
 - Email: safighauri@esquarelegal.com
 - Firm: https://esquarelegal.com
 - LinkedIn: https://www.linkedin.com/in/safi-ghauri
-- [Crypto lawyer in Dubai for Brazilian companies](https://www.safighauri.com/brazil-uae-crypto-lawyer.html): English page on VARA licensing and UAE structuring for Brazilian crypto companies and founders
